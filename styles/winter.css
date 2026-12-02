@@ -1,5 +1,5 @@
 /* A seasonal layer for the three landing pages; the product demo remains interactive. */
-.winter-season {
+html.winter-season body {
   background:
     radial-gradient(ellipse 750px 620px at 78% 5%, rgba(29, 92, 80, .28), transparent 68%),
     radial-gradient(ellipse 700px 540px at 0% 22%, rgba(127, 53, 34, .17), transparent 70%),
@@ -61,3 +61,8 @@
 @media (prefers-reduced-motion: reduce) {
   .winter-snow span { animation: none; }
 }
+
+/* Keep the regular site intact outside the one-time winter season. */
+html:not(.winter-season) .winter-greeting,
+html:not(.winter-season) .winter-tree,
+html:not(.winter-season) .winter-snow { display: none; }
