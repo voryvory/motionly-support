@@ -15,6 +15,8 @@
   <link rel="stylesheet" href="/styles/site.css?v=20260818">
   <link rel="stylesheet" href="/styles/app-demo.css?v=20260820">
   <link rel="stylesheet" href="/styles/section-demos.css?v=20260820-2">
+  <link rel="stylesheet" href="/styles/winter.css?v=20261202-2">
+  <script src="/scripts/winter-season.js?v=20261202"></script>
   <meta property="og:title" content="Motionly — 달릴까 망설이는 날을, 달리는 날로.">
   <meta property="og:description" content="날씨를 보고, GPS로 기록하고, 이어온 날들을 돌아보세요.">
   <meta property="og:type" content="website">
@@ -24,6 +26,7 @@
   <meta name="twitter:card" content="summary">
 </head>
 <body>
+  <div class="winter-snow" aria-hidden="true"><span></span><span></span><span></span></div>
   <a class="skip-link" href="#main">본문으로 이동</a>
   <header class="site-header"><div class="container header-inner">
     <a class="brand" href="/ko.html" aria-label="Motionly 홈"><img src="/assets/app-icon.png" alt="" width="38" height="38"><span>Motionly</span></a>
@@ -32,8 +35,9 @@
 
   <main id="main">
     <section class="container hero">
-      <div class="hero-copy reveal"><p class="eyebrow">Running &amp; walking log</p><h1>달릴까 망설이는 날을, <span class="accent-text">달리는 날로.</span></h1><p class="lead">현재 위치와 목적지를 확인하고 GPS로 경로·거리·시간을 기록하세요. 이번 주 목표와 쌓인 운동 기록을 한눈에 돌아볼 수 있습니다.</p><div class="cta-row"><a class="button orange" href="https://apps.apple.com/kr/app/id6752832437" target="_blank" rel="noopener">App Store에서 보기 <span aria-hidden="true">↗</span></a><a class="button secondary" href="#demo">화면 데모 보기</a></div><p class="support-line">iPhone · iOS 18.5 이상 · 日本語 / 한국어 / English</p></div>
+      <div class="hero-copy reveal"><p class="winter-greeting"><span aria-hidden="true">✦</span> 겨울의 한 걸음도, 반짝이는 기록으로.</p><p class="eyebrow">Running &amp; walking log</p><h1>달릴까 망설이는 날을, <span class="accent-text">달리는 날로.</span></h1><p class="lead">현재 위치와 목적지를 확인하고 GPS로 경로·거리·시간을 기록하세요. 이번 주 목표와 쌓인 운동 기록을 한눈에 돌아볼 수 있습니다.</p><div class="cta-row"><a class="button orange" href="https://apps.apple.com/kr/app/id6752832437" target="_blank" rel="noopener">App Store에서 보기 <span aria-hidden="true">↗</span></a><a class="button secondary" href="#demo">화면 데모 보기</a></div><p class="support-line">iPhone · iOS 18.5 이상 · 日本語 / 한국어 / English</p></div>
       <div id="demo" class="hero-visual hero-demo-visual reveal">
+        <div class="winter-tree" aria-hidden="true"><svg viewBox="0 0 190 250" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="tree-green" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#2d765f"/><stop offset="1" stop-color="#092f2b"/></linearGradient><radialGradient id="tree-light"><stop stop-color="#ffdd98" stop-opacity=".8"/><stop offset="1" stop-color="#ffbb57" stop-opacity="0"/></radialGradient></defs><ellipse cx="95" cy="230" rx="83" ry="13" fill="#c8e9ec" opacity=".13"/><circle cx="95" cy="119" r="92" fill="url(#tree-light)" opacity=".13"/><path d="M83 199h24v28H83z" fill="#79513b"/><path d="M95 15 51 86h17l-32 51h21l-38 65h152l-38-65h21l-32-51h17z" fill="url(#tree-green)" stroke="#8cc5ac" stroke-opacity=".38" stroke-width="2"/><path d="M65 91c18 11 43 14 61 2M48 138c30 17 69 19 95 1M31 192c41 19 86 20 128 0" fill="none" stroke="#e6f7ef" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/><path d="m95 1 4 8 9 1-6.5 6 1.5 9-8-4.4-8 4.4 1.5-9L82 10l9-1z" fill="#ffd792"/><g fill="#ffd48a"><circle cx="76" cy="91" r="3"/><circle cx="115" cy="112" r="3"/><circle cx="60" cy="148" r="3"/><circle cx="127" cy="161" r="3"/><circle cx="89" cy="184" r="3"/></g><g fill="#e9806b"><circle cx="103" cy="72" r="4"/><circle cx="83" cy="127" r="4"/><circle cx="113" cy="177" r="4"/><circle cx="51" cy="183" r="4"/></g></svg></div>
         <div class="app-demo" data-motionly-demo data-demo-locale="ko" data-state="0">
           <p class="sr-only" role="status" aria-live="polite" data-demo-status></p>
           <div class="demo-aurora" aria-hidden="true"></div>

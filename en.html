@@ -15,6 +15,8 @@
   <link rel="stylesheet" href="/styles/site.css?v=20260818">
   <link rel="stylesheet" href="/styles/app-demo.css?v=20260820">
   <link rel="stylesheet" href="/styles/section-demos.css?v=20260820-2">
+  <link rel="stylesheet" href="/styles/winter.css?v=20261202-2">
+  <script src="/scripts/winter-season.js?v=20261202"></script>
   <meta property="og:title" content="Motionly — Turn “maybe later” into today’s run.">
   <meta property="og:description" content="Check the weather, track with GPS, and look back on the days you kept moving.">
   <meta property="og:type" content="website">
@@ -24,6 +26,7 @@
   <meta name="twitter:card" content="summary">
 </head>
 <body>
+  <div class="winter-snow" aria-hidden="true"><span></span><span></span><span></span></div>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header"><div class="container header-inner">
     <a class="brand" href="/en.html" aria-label="Motionly home"><img src="/assets/app-icon.png" alt="" width="38" height="38"><span>Motionly</span></a>
@@ -32,8 +35,9 @@
 
   <main id="main">
     <section class="container hero">
-      <div class="hero-copy reveal"><p class="eyebrow">Running &amp; walking log</p><h1>Turn “maybe later” into <span class="accent-text">today’s run.</span></h1><p class="lead">Check your current location and destination, record your route, distance, and time with GPS, then review this week’s goal and your workout history.</p><div class="cta-row"><a class="button orange" href="https://apps.apple.com/us/app/id6752832437" target="_blank" rel="noopener">View on the App Store <span aria-hidden="true">↗</span></a><a class="button secondary" href="#demo">Try the demo</a></div><p class="support-line">Made for iPhone · iOS 18.5 or later · 日本語 / 한국어 / English</p></div>
+      <div class="hero-copy reveal"><p class="winter-greeting"><span aria-hidden="true">✦</span> Make every winter step a little brighter.</p><p class="eyebrow">Running &amp; walking log</p><h1>Turn “maybe later” into <span class="accent-text">today’s run.</span></h1><p class="lead">Check your current location and destination, record your route, distance, and time with GPS, then review this week’s goal and your workout history.</p><div class="cta-row"><a class="button orange" href="https://apps.apple.com/us/app/id6752832437" target="_blank" rel="noopener">View on the App Store <span aria-hidden="true">↗</span></a><a class="button secondary" href="#demo">Try the demo</a></div><p class="support-line">Made for iPhone · iOS 18.5 or later · 日本語 / 한국어 / English</p></div>
       <div id="demo" class="hero-visual hero-demo-visual reveal">
+        <div class="winter-tree" aria-hidden="true"><svg viewBox="0 0 190 250" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="tree-green" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#2d765f"/><stop offset="1" stop-color="#092f2b"/></linearGradient><radialGradient id="tree-light"><stop stop-color="#ffdd98" stop-opacity=".8"/><stop offset="1" stop-color="#ffbb57" stop-opacity="0"/></radialGradient></defs><ellipse cx="95" cy="230" rx="83" ry="13" fill="#c8e9ec" opacity=".13"/><circle cx="95" cy="119" r="92" fill="url(#tree-light)" opacity=".13"/><path d="M83 199h24v28H83z" fill="#79513b"/><path d="M95 15 51 86h17l-32 51h21l-38 65h152l-38-65h21l-32-51h17z" fill="url(#tree-green)" stroke="#8cc5ac" stroke-opacity=".38" stroke-width="2"/><path d="M65 91c18 11 43 14 61 2M48 138c30 17 69 19 95 1M31 192c41 19 86 20 128 0" fill="none" stroke="#e6f7ef" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/><path d="m95 1 4 8 9 1-6.5 6 1.5 9-8-4.4-8 4.4 1.5-9L82 10l9-1z" fill="#ffd792"/><g fill="#ffd48a"><circle cx="76" cy="91" r="3"/><circle cx="115" cy="112" r="3"/><circle cx="60" cy="148" r="3"/><circle cx="127" cy="161" r="3"/><circle cx="89" cy="184" r="3"/></g><g fill="#e9806b"><circle cx="103" cy="72" r="4"/><circle cx="83" cy="127" r="4"/><circle cx="113" cy="177" r="4"/><circle cx="51" cy="183" r="4"/></g></svg></div>
         <div class="app-demo" data-motionly-demo data-demo-locale="en" data-state="0">
           <p class="sr-only" role="status" aria-live="polite" data-demo-status></p>
           <div class="demo-aurora" aria-hidden="true"></div>

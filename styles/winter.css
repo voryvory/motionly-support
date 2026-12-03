@@ -1,0 +1,68 @@
+/* A seasonal layer for the three landing pages; the product demo remains interactive. */
+html.winter-season body {
+  background:
+    radial-gradient(ellipse 750px 620px at 78% 5%, rgba(29, 92, 80, .28), transparent 68%),
+    radial-gradient(ellipse 700px 540px at 0% 22%, rgba(127, 53, 34, .17), transparent 70%),
+    #080e12;
+}
+.winter-season .hero::before {
+  border-color: rgba(170, 221, 203, .15);
+  box-shadow: 0 0 120px rgba(78, 156, 128, .10) inset;
+}
+.winter-season .site-header { background: rgba(8, 14, 18, .8); }
+.winter-greeting {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  align-items: center;
+  gap: .65rem;
+  margin: 0 0 1.5rem;
+  padding: .55rem .9rem;
+  border: 1px solid rgba(190, 224, 204, .22);
+  border-radius: 999px;
+  background: rgba(47, 92, 69, .25);
+  color: #e0f1e3;
+  font-size: .88rem;
+  font-weight: 650;
+  letter-spacing: .015em;
+}
+.winter-greeting span { color: #ffcf80; font-size: 1rem; }
+.winter-tree {
+  position: absolute;
+  z-index: 5;
+  width: clamp(115px, 14vw, 185px);
+  left: -110px;
+  bottom: -8px;
+  filter: drop-shadow(0 14px 28px rgba(0, 0, 0, .35));
+  pointer-events: none;
+}
+.winter-tree svg { display: block; width: 100%; height: auto; }
+.winter-snow { position: fixed; inset: 0; z-index: 40; overflow: hidden; pointer-events: none; }
+.winter-snow span {
+  position: absolute;
+  inset: -100% 0 0;
+  opacity: .45;
+  background-image: radial-gradient(2px 2px at 8% 14%, #fff 95%, transparent), radial-gradient(1px 1px at 31% 58%, #fff 95%, transparent), radial-gradient(2px 2px at 53% 25%, #e6f8ff 95%, transparent), radial-gradient(1px 1px at 76% 79%, #fff 95%, transparent), radial-gradient(2px 2px at 91% 40%, #fff 95%, transparent);
+  background-size: 310px 390px;
+  animation: snowfall 24s linear infinite;
+}
+.winter-snow span:nth-child(2) { opacity: .28; background-size: 430px 470px; animation-duration: 34s; animation-delay: -12s; }
+.winter-snow span:nth-child(3) { opacity: .18; background-size: 230px 300px; animation-duration: 18s; animation-delay: -6s; }
+@keyframes snowfall { to { transform: translate3d(28px, 50%, 0); } }
+@media (max-width: 900px) {
+  .winter-greeting { margin-inline: auto; }
+  .winter-tree { left: -75px; bottom: -10px; width: 145px; }
+}
+@media (max-width: 640px) {
+  .winter-greeting { font-size: .8rem; margin-bottom: 1.3rem; }
+  .winter-tree { left: 0; bottom: -18px; width: 90px; }
+  .winter-snow span:nth-child(3) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .winter-snow span { animation: none; }
+}
+
+/* Keep the regular site intact outside the one-time winter season. */
+html:not(.winter-season) .winter-greeting,
+html:not(.winter-season) .winter-tree,
+html:not(.winter-season) .winter-snow { display: none; }
